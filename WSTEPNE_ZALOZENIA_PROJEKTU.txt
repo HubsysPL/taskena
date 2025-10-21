@@ -1,0 +1,1 @@
+"Taskena" to projekt otwarto-źródłowy. Darmowe narzędzie do zarządzania projektami, które będzie zawierać funkcje znane z Jira, zbudowane na TALL Stacku.
