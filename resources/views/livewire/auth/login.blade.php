@@ -38,15 +38,15 @@
                 @endif
             </div>
 
-            <!-- Remember Me -->
-            <flux:checkbox name="remember" :label="__('Remember me')" :checked="old('remember')" />
-
             <div class="flex items-center justify-end">
-                <flux:button variant="primary" type="submit" class="w-full" data-test="login-button">
-                    {{ __('Log in') }}
-                </flux:button>
+                <button variant="primary" type="submit" class="btn bg-gray-700 text-white w-full" data-test="login-button">
+                   Zaloguj się hasłem
+                </button>
             </div>
         </form>
+        <x-authenticate-passkey>
+        <button class="bg-blue-500 text-white px-4 py-2 rounded w-full">Zaloguj się przez Passkey</button>
+    </x-authenticate-passkey>
 
         @if (Route::has('register'))
             <div class="space-x-1 text-sm text-center rtl:space-x-reverse text-zinc-600 dark:text-zinc-400">

@@ -1,1 +1,10 @@
 "Taskena" to projekt otwarto-źródłowy. Darmowe narzędzie do zarządzania projektami, które będzie zawierać funkcje znane z Jira, zbudowane na TALL Stacku.
+
+### Wykorzystywane paczki ###
+- laravel-passkeys
+- laravel-multitenancy
+    Strefy wydzielone na podstawie subdomen ({tenant}.domain.tld)
+- laravel-permission
+    RBAC
+- laravel-backup
+    Backup plików i bazy danych
