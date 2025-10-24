@@ -6,7 +6,7 @@
     </form>
 
     @if($message = session()->get('authenticatePasskey::message'))
-        <div class="bg-red-100 text-red-700 p-4 border border-red-400 rounded">
+        <div class="bg-red-500 text-white p-4 border border-red-600 rounded mb-6">
             {{ $message }}
         </div>
     @endif
